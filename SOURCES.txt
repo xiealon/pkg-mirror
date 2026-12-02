@@ -1,2 +1,2 @@
-apk  source=xiealon/apk  HEAD=0ce710de6fadcbf342d51fd7834f8780f7085df3  synced=2026-11-20T09:08:01Z
-store  source=xiealon/store  HEAD=5367beeafdc8893bbc12657b9e9de638144b9493  synced=2026-11-20T09:08:15Z
+apk  source=xiealon/apk  HEAD=709bcd3aa08e9a31c02b13f5aca8398476612095  synced=2026-12-02T14:57:19Z
+store  source=xiealon/store  HEAD=c49cd3e640f230fb7ecbf8ea82d10664e55e277c  synced=2026-12-02T14:57:40Z
